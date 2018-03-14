@@ -38,9 +38,7 @@ Use CMake-GUI to configure and generate makefiles.
  * WITH_PROTOBUF
  * WITH_VTK
  * WITH_WEBP
-
-Disable one of BUILD_opencv_calib3d or BUILD_opencv_features2d (when both enabled, linking issues occur)
-
+ * Disable one of BUILD_opencv_calib3d or BUILD_opencv_features2d (when both enabled, linking issues occur)
 4. Click "Generate"
 5. Build via `make`
 
