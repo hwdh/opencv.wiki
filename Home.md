@@ -1,5 +1,5 @@
 ## Introduction
-The purpose of this repo is to make OpenCV 3.4.1 compilable using Embarcadero C++ Builder 10.2 
+The purpose of this repo is to make OpenCV 3.4.1 compilable using Embarcadero C++ Builder 10.2.2
 
 ## Instructions
 Use CMake-GUI to configure and generate makefiles.
@@ -39,4 +39,8 @@ Use CMake-GUI to configure and generate makefiles.
  * WITH_VTK
  * WITH_WEBP
 
+Disable one of BUILD_opencv_calib3d or BUILD_opencv_features2d (when both enabled, linking issues occur)
+
+4. Click "Generate"
+5. Build via `make`
 
